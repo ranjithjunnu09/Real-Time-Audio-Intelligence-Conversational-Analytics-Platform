@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# Data files
+data/raw_audio/
+data/vector.index
+data/metadata.json
+
+# OS files
+.DS_Store
+Thumbs.db
